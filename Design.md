@@ -4,4 +4,7 @@ Plan for the design of my game.
 
 ***
 
-### Concepts & Variables
+## Variables & Classes
+
+### Dependencies 
+
