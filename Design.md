@@ -4,4 +4,4 @@ Plan for the design of my game.
 
 ***
 
-Concepts & Variables
+##Concepts & Variables
