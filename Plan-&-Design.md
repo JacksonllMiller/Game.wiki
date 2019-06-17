@@ -14,10 +14,31 @@ Panel - The game panel allows certain variables to exist within it's limits.
 ## Variables
 Score - The score will be recorded as an integer.
 
+Time - The time will be displayed as 
+
 Area - The area will be set and limited with a rectangle.
 
 Paddles - The paddles will be implemented as Bitmaps.
+
 Ball - 
+
+## Inputs
+Player's team name.
+
+Mouse click in order to start and stop the running of the game.
+
+Moving up and down arrow etc, keys in order to move the paddles up and down the panel.
+
+## Outputs
+Display time remaining.
+
+Display score.
+
+Display team names.
+
+Ball moving across the panel.
+
+Paddles moving up and down the panel.
 
 ***
 
