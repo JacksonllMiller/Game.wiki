@@ -55,5 +55,10 @@ Display initial game screen.
 
 Declare the specific variables that will be used.
 
+Display the instruction box.
+
+Accept two valid team names.
+
+
 ***
 
