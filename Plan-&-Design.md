@@ -59,6 +59,25 @@ Display the instruction box.
 
 Accept two valid team names.
 
+Display correct number of lives.
+
+Display correct time.
+
+When the player clicks 'Start', enable all timers in order to start the game.
+
+Repeat.
+
+Move the ball across the game panel.
+
+Move each player's paddle up or down in response to the specific key actions.
+
+If the ball reaches either end of the game area then, place ball in the middle of the screen.
+
+Increase score by 1.
+
+Decrease lives by 1.
+
+Display new lives and score.
 
 ***
 
