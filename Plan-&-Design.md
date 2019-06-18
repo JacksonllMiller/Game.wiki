@@ -50,5 +50,8 @@ Check collisions between the ball and paddles, as well as when the ball hits eit
 Then can update the score of which ever team necessary according to the code.
 If a certain time limit is reached, implement a speed increase.
 
+## Pseudo-code
+
+
 ***
 
