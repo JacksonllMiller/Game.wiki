@@ -12,13 +12,13 @@ Text Box - UI element used to allow players to input their team names.
 Panel - The game panel allows certain variables to exist within it's limits.
 
 ## Variables
-Score - The score will be recorded as an integer.
+Score - The score will be recorded as an 'integer'.
 
 Time - The time will be displayed as 
 
-Area - The area will be set and limited with a rectangle.
+Area - The area will be set and limited with a 'rectangle'.
 
-Paddles - The paddles will be implemented as Bitmaps.
+Paddles - The paddles will be implemented as 'Bitmaps'.
 
 Ball - 
 
@@ -51,7 +51,9 @@ Then can update the score of which ever team necessary according to the code.
 If a certain time limit is reached, implement a speed increase.
 
 ## Pseudo-code
+Display initial game screen.
 
+Declare the specific variables that will be used.
 
 ***
 
