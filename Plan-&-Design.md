@@ -79,7 +79,7 @@ Decrease lives by 1.
 
 Display new lives and score.
 
-Until the player clicks the 'Stop' button or the game ends due to lives.
+Until the player clicks the 'Stop' button or the game ends due to minimum lives.
 
 ***
 
