@@ -1,10 +1,10 @@
 ## Game Specifications
 
-* Give clear user instructions when game starts. DONE
+* Give clear user instructions when game starts. ### DONE
 
-* The game should be where the player controls an object, which is able to move about the game area. DONE
+* The game should be where the player controls an object, which is able to move about the game area. ### DONE
 
-* The player's name must be input. DONE
+* The player's name must be input. ### DONE
 
 * State the goals of the game.
 
