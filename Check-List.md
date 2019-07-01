@@ -1,8 +1,8 @@
 ## Game Specifications
 
-#Uncomplete
+# Incomplete
 
-#Complete
+# Complete
 
 * Give clear user instructions when game starts.
 
