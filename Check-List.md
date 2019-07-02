@@ -2,8 +2,6 @@
 
 ### Incomplete
 
-* The player's name must be input.
-
 * Have a way of making your game more challenging. 
 
 * Trials must be conducted on multiple components.
@@ -21,5 +19,7 @@
 * The game should be where the player controls an object, which is able to move about the game area. DONE
 
 * State the goals of the game.
+
+* The player's name must be input.
 
 ***
