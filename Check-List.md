@@ -16,7 +16,7 @@
 
 * Give clear user instructions when game starts.
 
-* The game should be where the player controls an object, which is able to move about the game area. DONE
+* The game should be where the player controls an object, which is able to move about the game area.
 
 * State the goals of the game.
 
