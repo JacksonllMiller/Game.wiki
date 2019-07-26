@@ -50,6 +50,11 @@ Check collisions between the ball and paddles, as well as when the ball hits eit
 Then can update the score of which ever team necessary according to the code.
 If a certain time limit is reached, implement a speed increase.
 
+## Relevant Implications 
+Usability - The usability of my game will be very simplistic and easy to all who use it. This will be done by having very clear instructions along with limited screen clutter and buttons. Designing my game in such a way will mean the usability of the program is covered.
+
+Functionality - The functionality of my program will be covered by ensuring that I complete detailed testing of every possible function within my program. Doing this will ensure that no issues will arise suddenly whilst in use, therefore avoiding low quality experiences for the user.
+
 ## Pseudo-code
 Display initial game screen.
 
