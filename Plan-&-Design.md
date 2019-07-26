@@ -55,6 +55,8 @@ Usability - The usability of my game will be very simplistic and easy to all who
 
 Functionality - The functionality of my program will be covered by ensuring that I complete detailed testing of every possible function within my program. Doing this will ensure that no issues will arise suddenly whilst in use, therefore avoiding low quality experiences for the user.
 
+Legal - I will be creating my own game paddles plus ball using photoshop in order to avoid using images that may not allow for use of of them. This is a simple solution to a possible issue that will only take me a short period of time.
+
 ## Pseudo-code
 Display initial game screen.
 
