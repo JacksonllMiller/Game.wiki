@@ -20,10 +20,10 @@ Area - The area will be set and limited with a 'rectangle'.
 
 Paddles - The paddles will be implemented as 'Bitmaps'.
 
-Ball - 
+Ball - The ball will be implemented as a 'Bitmap'.
 
 ## Inputs
-Player's team name.
+Player's seperate team names.
 
 Mouse click in order to start and stop the running of the game.
 
