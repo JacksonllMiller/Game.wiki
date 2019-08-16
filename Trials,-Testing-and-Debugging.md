@@ -1,3 +1,7 @@
+## Trialing
+
+4 Player Functionality 
+
 ## Testing Components
 
 Game Instructions
