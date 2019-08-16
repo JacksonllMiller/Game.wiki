@@ -41,7 +41,7 @@ Ball moving across the panel.
 Paddles moving up and down the panel.
 
 ## Processing
-The program needs to move the ball across the panel (pnlGame).
+The program needs to move the ball across the panel while also using random ball speeds in order to introduce difficulty (pnlGame).
 A timer will be used in order animate the paddles moving.
 This includes scanning for the KeyDown event indicating the set keys are down, allowing the paddles to move.
 A KeyUp event also needs to be registered to enable smooth movement indicating when the keys have been released.
