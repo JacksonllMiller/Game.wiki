@@ -21,3 +21,8 @@ I have made it so that when the specific score is reached the speed will increas
 ![](https://i.imgur.com/OEhZUKL.png)
 
 I used rectangles to create all the objects needed on the form, also adding colour. This drew the object nicely and worked well.
+
+### Key Events To Move Paddle
+![](https://i.imgur.com/LV6Q4Co.png)
+
+Using the keydown event, I made the paddle move up and down the panel smoothly without issues.
