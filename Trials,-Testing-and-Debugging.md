@@ -15,4 +15,4 @@ When the start key is pressed on C# and it launches, the first thing to open is 
 ### Increase Difficulty
 ![](https://i.imgur.com/SI0HY2X.png)
 
-I have made it so that when the specific score is reached the speed will increase making it more difficult to get the last point.
+I have made it so that when the specific score is reached the speed will increase making it more difficult to get the last point. This worked perfectly as I wanted it to.
