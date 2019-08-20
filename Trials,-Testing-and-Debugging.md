@@ -6,7 +6,7 @@ After trialing the four player functionality within the code, I have made the ch
 
 ## Testing Components
 
-###Game Instructions
+### Game Instructions
 
 ![](https://i.imgur.com/Jxw5gR0.png)
 
