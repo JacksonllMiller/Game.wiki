@@ -16,6 +16,7 @@ When the start key is pressed on C# and it launches, the first thing to open is 
 ![](https://i.imgur.com/SI0HY2X.png)
 
 I have made it so that when the specific score is reached the ball speed will increase making it more difficult to get the last point. 
+
 ![](https://i.imgur.com/8syMOoz.png) 
 
 I also made the AI a tad better. This worked perfectly as I wanted it to.
