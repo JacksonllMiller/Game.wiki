@@ -34,6 +34,6 @@ Using the keydown event, I made the paddle move up and down the panel smoothly w
 ### Saving Scores
 ![](https://i.imgur.com/maN9il8.png)
 
-![](https://i.imgur.com/Of7PrpL.png)
+![](https://i.imgur.com/feKAiCf.png)
 
 I used read and write function for txt file so it takes what is on the file directly and places it on the label.
