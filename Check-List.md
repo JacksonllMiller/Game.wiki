@@ -2,12 +2,6 @@
 
 ### Incomplete
 
-* Trials must be conducted on multiple components.
-
-* Show testing and debugging of the program (carried out in an organised way).
-
-* The ten highest scores must be saved and players can try beat these scores.
-
 ### Complete
 
 * Give clear user instructions when game starts.
@@ -21,5 +15,11 @@
 * Have a way of making your game more challenging. 
 
 * The program consists of a main class and a support class to implement the logic of the game.
+
+* Trials must be conducted on multiple components.
+
+* Show testing and debugging of the program (carried out in an organised way).
+
+* The ten highest scores must be saved and players can try beat these scores.
 
 ***
