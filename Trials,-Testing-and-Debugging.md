@@ -30,3 +30,8 @@ I used rectangles to create all the objects needed on the form, also adding colo
 ![](https://i.imgur.com/LV6Q4Co.png)
 
 Using the keydown event, I made the paddle move up and down the panel smoothly without issues.
+
+### Saving Scores
+![](https://i.imgur.com/maN9il8.png)
+
+I used read and write function for txt file so it takes what is on the file directly and places it on the label.
