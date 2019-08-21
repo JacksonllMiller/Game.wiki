@@ -82,11 +82,9 @@ If the ball reaches either end of the game area then, place ball in the middle o
 
 Increase score by 1.
 
-Decrease lives by 1.
+Display new score.
 
-Display new lives and score.
-
-Until the player clicks the 'Stop' button or the game ends due to minimum lives.
+Until the player clicks the 'Stop' button or the game ends due to maximum points.
 
 ***
 
