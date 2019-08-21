@@ -1,7 +1,5 @@
 ## Trialing
 
-![](https://www.youtube.com/watch?v=GJqZhkjeyf8)
-
 #### Four Player Functionality 
 
 After trialing the four player functionality within the code, I have made the choice to change the number of players from four to one, while having the other paddle be AI controlled. The overall game design and plan will continue to be the exact same as planned, the only difference is having two paddles. This decision was made based off of two factors, one being the difficulty of pressing 4 different sets of keys on the same keyboard for the players themselves. The other being the difficulty level of the game itself, considering two paddles on each team will take up most of the space, there will be little chance for points to be scored.
