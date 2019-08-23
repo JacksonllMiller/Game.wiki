@@ -40,7 +40,7 @@ I used rectangles to create all the objects needed on the form, also adding colo
 Using the keydown event, I made the paddle move up and down the panel smoothly without issues.
 
 ### Saving Scores
-![](https://i.imgur.com/maN9il8.png)
+![](https://i.imgur.com/BScY7HH.png)
 
 ![](https://i.imgur.com/feKAiCf.png)
 
