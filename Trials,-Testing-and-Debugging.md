@@ -44,4 +44,4 @@ Using the keydown event, I made the paddle move up and down the panel smoothly w
 
 ![](https://i.imgur.com/RCc5CTn.png)
 
-I used read and write function for txt file so it takes what is on the file directly and places it on the label.
+I used Save and Load function for txt file so it takes what is on the file directly and places it on the label.
