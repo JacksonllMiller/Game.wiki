@@ -2,7 +2,7 @@
 
 ### Video
 
-https://youtu.be/rT20xSAuGrU
+https://www.youtube.com/watch?v=bwpUX1-f0hs&feature=youtu.be
 
 #### Four Player Functionality 
 
